@@ -40,7 +40,7 @@ Pré-requisitos: Node.js LTS e o app **Expo Go** no celular.
 
 ```bash
 git clone https://github.com/grazielle-moura-de-souza/mobile-react-native.git
-cd olho-no-bolso
+cd mobile-react-native/olho-no-bolso
 npm install
 npx expo start
 ```
