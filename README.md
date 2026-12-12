@@ -12,8 +12,8 @@ Aplicativos mobile que desenvolvi durante o curso de **Gestão da Tecnologia da 
 
 | Pasta | O que é |
 |---|---|
-| [olho-no-bolso](./olho-no-bolso) | App de controle de gastos com login, rendas, benefícios, gastos futuros e calculadora de tetos (trabalho em grupo) |
-| [agenda-estudante](./agenda-estudante) | Agenda do estudante com navegação entre telas usando React Navigation |
+| [olho-no-bolso](./olho-no-bolso) | App de controle de gastos com login, entradas do mês, gastos fixos, parcelados e variáveis, calculadora de tetos e alertas (trabalho em grupo, com 49 testes automatizados) |
+| [agenda-estudante](./agenda-estudante) | Agenda de tarefas com Bottom Tabs, Drawer e Stack (React Navigation), TypeScript e AsyncStorage |
 
 ## 🔗 Veja também
 - [Programação Web](https://github.com/grazielle-moura-de-souza/programa-o-web)
